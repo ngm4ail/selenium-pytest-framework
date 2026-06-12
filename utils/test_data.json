@@ -1,0 +1,6 @@
+[
+    {"username": "wronguser", "password": "wrongpass", "expected": "invalid"},
+    {"username": "tomsmith", "password": "wrongpass", "expected": "invalid"},
+    {"username": "wronguser", "password": "SuperSecretPassword!", "expected": "invalid"},
+    {"username": "tomsmith", "password": "SuperSecretPassword!", "expected": "secure area"}
+]
